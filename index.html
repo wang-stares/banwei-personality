@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>班味耗损人格 · 你不是不想干，你是每天被抽走一点</title>
+<meta name="description" content="20 道题，3 分钟。测出你在工位上，是怎么把自己耗掉的。16 种班味人格，不登录、不上传。">
+<meta name="theme-color" content="#F2EFE6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="班味耗损人格 · 你不是不想干，你是每天被抽走一点">
+<meta property="og:description" content="20 道题，16 种班味人格。周报文学家、会议刺客、准点起义、辞职预备役……你是哪一种？">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F2EFE6'/%3E%3Crect x='10' y='12' width='44' height='12' fill='%23101010'/%3E%3Crect x='10' y='30' width='30' height='4' fill='%23101010'/%3E%3Crect x='10' y='40' width='38' height='4' fill='%23FF3B1F'/%3E%3Crect x='10' y='50' width='22' height='4' fill='%23101010'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://miaoda.feishu.cn" crossorigin>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Noto+Serif+SC:wght@900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="index.html">BURN<span>班味耗损</span></a>
+  <nav>
+    <a href="#gallery">16 种班味</a>
+    <a href="#about">说明</a>
+  </nav>
+</header>
+
+<main>
+<section id="view-home" class="view on">
+  <div class="wrap">
+    <div class="hero">
+      <div id="friendbar" class="friendbar" hidden></div>
+      <div class="eyebrow"><i></i>Employee Burnout Test / 2026</div>
+      <h1>你不是不想干<br>你是每天<br><em>被抽走一点</em>。</h1>
+      <p class="lede">20 道题，3 分钟。测出你在工位上，是怎么把自己耗掉的。<br>不登录、不上传，答案只留在你的浏览器里。</p>
+      <div class="actions">
+        <button class="btn primary" data-go="test">开始测试 →</button>
+        <a class="btn ghost" href="#gallery">先看 16 种班味</a>
+      </div>
+      <div class="meta">16 种班味人格 · 20 题 · 3 分钟 · 不收集任何数据</div>
+    </div>
+
+    <section class="block">
+      <div class="slabel">/ WHY</div>
+      <h2 class="sect-title">不是某一件事压垮你，<br>是每天都被拿走一点。</h2>
+      <div class="cols">
+        <div class="col"><div class="num">01</div><h3>你学会了在会议室里消失</h3><p>坐着，点头，记下来。你不反对，也不承诺，把自己调成了一个不会出错的背景。</p></div>
+        <div class="col"><div class="num">02</div><h3>你把委屈写成周报</h3><p>「进度略慢，下周补上」。括号里那句才是真话，但没人问你括号里是什么。</p></div>
+        <div class="col"><div class="num">03</div><h3>你用加班换一点心安</h3><p>不是活多，是不敢先走。灯关得最晚的人，往往也是最没有底气的人。</p></div>
+      </div>
+    </section>
+
+    <section class="block" id="about">
+      <div class="slabel">/ ABOUT</div>
+      <h2 class="sect-title">这是个玩梗测试，<br>不是绩效评估。</h2>
+      <div class="about">
+        <p><strong>不是心理诊断。</strong>没有量表、没有常模、没有 HR 背书。它只是把你每天的反应，归了个类。</p>
+        <p><strong>不采集任何数据。</strong>没有服务器、没有埋点。所有计算都在浏览器里完成，不传到任何地方。</p>
+        <p><strong>如果你真的快撑不住了。</strong>先别裸辞，也别硬撑。找一个人说一句具体的话，比任何标签都有用。持续失眠、心悸、提不起兴趣超过两周，去看医生。</p>
+      </div>
+    </section>
+  </div>
+</section>
+
+<section id="view-test" class="view">
+  <div class="testbar">
+    <div class="wrap">
+      <span id="stepText">01 / 20</span>
+      <div class="pbar"><i id="pbar"></i></div>
+      <span id="pctText">0%</span>
+    </div>
+  </div>
+  <div class="wrap"><div class="qwrap" id="qwrap"></div></div>
+</section>
+
+<section id="loading" class="view">
+  <div>
+    <div class="loadcore" id="loadcore">正在统计你叹气的次数</div>
+    <div class="loadbar"><i></i></div>
+    <div class="loadtip">PROCESSING…</div>
+  </div>
+</section>
+
+<section id="view-result" class="view">
+  <div class="wrap result" id="resultWrap"></div>
+</section>
+
+<section id="view-gallery" class="view">
+  <div class="wrap gallery">
+    <div class="slabel">/ ALL 16</div>
+    <h2 class="sect-title">16 种班味，<br>总有一种是你同事。</h2>
+    <div class="ggrid" id="ggrid"></div>
+    <div class="after" style="margin-top:34px">
+      <button data-go="home">← 回到首页</button>
+      <button data-go="test">直接测一次</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <span>BURN · 班味耗损测试 · 2026</span>
+  <span>仅供娱乐 · 不构成任何诊断</span>
+</footer>
+
+<div id="modal"><div class="modalbox"><button class="close" id="modalClose">✕</button><div id="modalBody"></div></div></div>
+
+<div id="posterbox">
+  <button class="posterclose" id="posterClose">✕</button>
+  <canvas id="poster"></canvas>
+  <div class="posterbtns">
+    <a class="btn primary" id="posterDownload" download="班味耗损.png">下载图片</a>
+    <button class="btn ghost" id="posterCopy">复制文案</button>
+  </div>
+  <div class="posterhint">手机上可长按图片保存 · 发出去时别忘了带上你的类型</div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
